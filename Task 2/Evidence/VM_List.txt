@@ -1,0 +1,12 @@
+VM Inventory
+
+1. Kali Linux (Attacker)
+   NAT IP: 172.16.87.128
+   Host-Only IP: 192.168.13.129
+
+2. Red Hat Enterprise Linux (Target)
+   NAT IP: 172.16.87.129
+   Host-Only IP: 192.168.13.130
+
+Application:
+OWASP Juice Shop (Podman)

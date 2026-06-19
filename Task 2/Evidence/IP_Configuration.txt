@@ -1,0 +1,15 @@
+Network Configuration
+
+Kali Linux
+- NAT: 172.16.87.128
+- Host-Only: 192.168.13.129
+
+Red Hat Enterprise Linux
+- NAT: 172.16.87.129
+- Host-Only: 192.168.13.130
+
+Validation:
+- Ping successful
+- Nmap successful
+- Burp Suite successful
+- Wireshark successful
