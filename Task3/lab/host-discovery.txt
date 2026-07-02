@@ -1,0 +1,10 @@
+# Nmap 7.94SVN scan initiated Thu Jul  2 22:10:39 2026 as: nmap -Pn -oN host-discovery.txt 192.168.13.130
+Nmap scan report for 192.168.13.130
+Host is up (0.018s latency).
+Not shown: 979 filtered tcp ports (no-response), 18 filtered tcp ports (host-unreach)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+3000/tcp open  ppp
+9090/tcp open  zeus-admin
+
+# Nmap done at Thu Jul  2 22:10:52 2026 -- 1 IP address (1 host up) scanned in 12.64 seconds
